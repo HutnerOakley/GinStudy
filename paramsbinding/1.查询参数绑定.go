@@ -15,7 +15,7 @@ import (
 
 type searchQuery struct {
 	Keyword string `form:"keyword" binding:"required"` // 必须传keyword
-	Page    int    `form:"page,default=1"`             // 不传默认是1
+	Page    int    `form:" ,default=1"`                // 不传默认是1
 }
 
 func SearchHandler(c *gin.Context) {
